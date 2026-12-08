@@ -3,7 +3,7 @@
 # Hi, I'm Richard 👋
 
 <a href="https://richardprax.de">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Software+Engineer+f%C3%BCr+KI-Integration;6+eigene+Apps+mit+MCP-Schnittstelle;Next.js+%26+React+Native;M.Sc.+Informatik+%40+FH+Erfurt&font=Fira+Code&center=true&width=600&height=45&color=0EA5E9&vCenter=true&size=22&pause=1500" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=Software+Engineer+f%C3%BCr+KI-Integration;Eigene+Dienste+mit+MCP-Schnittstelle;Next.js+%26+React+Native;M.Sc.+Informatik+%40+FH+Erfurt&font=Fira+Code&center=true&width=600&height=45&color=0EA5E9&vCenter=true&size=22&pause=1500" alt="Typing SVG" />
 </a>
 
 </div>
@@ -12,9 +12,10 @@
 
 > Ich baue Software, mit der KI arbeiten kann – und prüfe, ob sie das zuverlässig tut.
 
-- 🤖 **KI-Integration:** sechs eigene Apps mit MCP-Schnittstelle (Immo-Check, Lerncoach, Cockpit …), die Claude direkt bedienen kann
+- 🤖 **KI-Integration:** eigene kleine Dienste für den Alltag, die Claude über MCP bedienen kann – die Dienste rechnen und speichern selbst, die KI wählt nur die Werkzeuge
 - 🧪 **KI-Qualität:** Bachelorarbeit zu KI-gestützter End-to-End-Testautomatisierung (Note **1,0**, Förderpreis der FH Erfurt), heute KI in der Testautomatisierung als Werkstudent bei der **IBYKUS AG**
-- 📱 **Web & Mobile:** Next.js und React Native/Expo – **Beach Together** mit 600 registrierten Nutzern im App Store
+- 📱 **Web & Mobile:** Next.js und React Native/Expo – **Beach Together** im App Store und bei Google Play
+- 🏐 **Ehrenamt:** Tippspiel für die Volleyballteams des HSV Weimar
 - 🚀 **Vom Prototyp in den Betrieb:** eigener Server mit Docker, automatischen Releases, Backups und Monitoring
 - 🎓 Masterstudent Angewandte Informatik an der FH Erfurt (Bachelor **1,2**)
 
@@ -60,7 +61,6 @@
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 ![Maestro](https://img.shields.io/badge/Maestro-FF6B6B?style=for-the-badge&logo=mobile&logoColor=white)
 ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
-![DeepEval](https://img.shields.io/badge/DeepEval-8A2BE2?style=for-the-badge&logo=probot&logoColor=white)
 
 **🧰 Tools**
 
@@ -75,22 +75,22 @@
 <tr>
 <td width="50%" valign="top">
 
-**🏠 [Immo-Check](https://richardprax.de/projekte/immo-check/)**
-*Wohnungsinserate in Minuten bewerten – im Browser oder über Claude*
-
-`Next.js` `SQLite` `MCP` `PWA`
-
-Getesteter Rechenkern, Standortdaten aus offenen Quellen, Score aus 19 Kriterien, 16 MCP-Werkzeuge. [Live ausprobieren →](https://richardprax.de/demos/#immo)
-
-</td>
-<td width="50%" valign="top">
-
 **🏐 [Beach Together](https://richardprax.de/projekte/beach-together/)**
 *Community-App für Beachvolleyball*
 
 `React Native` `Expo` `Supabase` `Maestro`
 
-600 registrierte Nutzer, 612 Unit-Tests, 25 ADRs, im App Store und bei Google Play.
+Offene Spiele in der Nähe finden, beitreten und sich im Chat abstimmen. Zugriffsregeln direkt in der Datenbank, mit eigenen Tests abgesichert. Im App Store und bei Google Play.
+
+</td>
+<td width="50%" valign="top">
+
+**🤖 [Dienste, die KI bedienen kann](https://richardprax.de/projekte/ki-schnittstelle/)**
+*Eigene Dienste mit MCP-Schnittstelle auf eigenem Server*
+
+`Next.js` `SQLite` `MCP` `Docker` `nginx`
+
+Jeder Dienst hat eine Aufgabe und bietet dieselben Funktionen als App, REST-API und MCP-Werkzeuge. Automatische Releases mit Rücksprung, Backups außer Haus, Monitoring mit Alarm.
 
 </td>
 </tr>
@@ -102,23 +102,35 @@ Getesteter Rechenkern, Standortdaten aus offenen Quellen, Score aus 19 Kriterien
 
 `LLMs` `Evaluation` `Playwright` `Java`
 
-Note 1,0, Förderpreis der FH Erfurt.
+Sprachmodelle erzeugen aus Kundenanforderungen End-to-End-Tests, ein Evaluationsframework misst, ob sie wirken. Note 1,0, Förderpreis der FH Erfurt.
 
 </td>
 <td width="50%" valign="top">
 
-**🌐 [Websites mit CMS](https://richardprax.de/projekte/websites/)**
-*Seiten, die Betreiber selbst pflegen*
+**🏆 [Tippspiel HSV Weimar](https://richardprax.de/projekte/tippspiel/)**
+*Saison-Tippspiel für die Volleyballteams meines Vereins (ehrenamtlich)*
 
-`Next.js` `Keystatic` `Docker`
+`Next.js` `PostgreSQL` `Supabase` `Web Push`
 
-back2move.de live, weitere Seiten für Verein und Betriebe im Bau.
+Ein Spieltag am Handy schnell getippt, Anmeldung mit Name und PIN statt E-Mail, Erinnerung vor dem Tippschluss nur auf Wunsch.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+**🌐 [Website back2move](https://richardprax.de/projekte/websites/)**
+*Website einer Physiotherapiepraxis*
+
+`Next.js` `Docker` `GitHub Actions`
+
+Schnell und datensparsam. Jede Änderung läuft als Pull Request durch automatische Prüfungen und geht als fertiges Image live – bewusst ohne Chatbot und ohne CMS.
 
 </td>
 </tr>
 </table>
 
-**▶️ [Demos auf richardprax.de](https://richardprax.de/demos/)** – Immo-Rechner und Lernkarten mit echtem App-Code, ein aufgezeichneter Claude-Ablauf und kurze Videos.
+**▶️ [Demos auf richardprax.de](https://richardprax.de/demos/)** – Lernkarten mit echtem App-Code im Browser und kurze Videos meiner Dienste.
 
 ---
 
