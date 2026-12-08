@@ -10,10 +10,10 @@
 
 ### 🧭 About Me
 
-> Ich baue Software, mit der KI arbeiten kann – und prüfe, ob sie das zuverlässig tut.
+> Ich finde heraus, was mit KI möglich ist und wo ihre Grenzen liegen – und baue daraus Lösungen, die im Alltag laufen.
 
 - 🤖 **KI-Integration:** eigene kleine Dienste für den Alltag, die Claude über MCP bedienen kann – die Dienste rechnen und speichern selbst, die KI wählt nur die Werkzeuge
-- 🧪 **KI-Qualität:** Bachelorarbeit zu KI-gestützter End-to-End-Testautomatisierung (Note **1,0**, Förderpreis der FH Erfurt), heute KI in der Testautomatisierung als Werkstudent bei der **IBYKUS AG**
+- 🔬 **KI erforschen:** Bachelorarbeit dazu, wie weit Sprachmodelle in der End-to-End-Testautomatisierung tragen (Note **1,0**, Förderpreis der FH Erfurt), heute KI in der Testautomatisierung als Werkstudent bei der **IBYKUS AG**
 - 📱 **Web & Mobile:** Next.js und React Native/Expo – **Beach Together** im App Store und bei Google Play
 - 🏐 **Ehrenamt:** Tippspiel für die Volleyballteams des HSV Weimar
 - 🚀 **Vom Prototyp in den Betrieb:** eigener Server mit Docker, automatischen Releases, Backups und Monitoring
@@ -23,7 +23,7 @@
 
 ### 🛠️ Tech Stack
 
-**🤖 KI-Integration & Qualität**
+**🤖 KI-Integration & Forschung**
 
 ![MCP](https://img.shields.io/badge/MCP-111111?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
@@ -102,7 +102,7 @@ Jeder Dienst hat eine Aufgabe und bietet dieselben Funktionen als App, REST-API 
 
 `LLMs` `Evaluation` `Playwright` `Java`
 
-Sprachmodelle erzeugen aus Kundenanforderungen End-to-End-Tests, ein Evaluationsframework misst, ob sie wirken. Note 1,0, Förderpreis der FH Erfurt.
+Sprachmodelle erzeugen aus Kundenanforderungen End-to-End-Tests, ein eigenes Evaluationsframework zeigt, wie weit das trägt. Note 1,0, Förderpreis der FH Erfurt.
 
 </td>
 <td width="50%" valign="top">
